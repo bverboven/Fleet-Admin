@@ -76,6 +76,11 @@ export default {
         nl: "Vul je gebruikersnaam & wachtwoord in",
         fr: "Saisissez votre nom d'utilisateur et votre mot de passe pour vous connecter.",
     },
+    notConfirmed: {
+        en: "This account is not confirmed yet. Follow the link we mailed you.",
+        fr: "Ce compte n'est pas encore confirmé. Suivez le lien que nous vous avons envoyé.",
+        nl: "Deze account is nog niet bevestigd. Volg de link die we u gemaild hebben.",
+    },
     signInErrorMsg: {
         en: "Unfortunately, signing in failed.",
         nl: "Helaas, het aanmelden is mislukt.",

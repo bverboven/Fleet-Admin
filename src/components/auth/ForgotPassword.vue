@@ -47,15 +47,15 @@ const router = useRouter()
 const resetPasswordRoute = router.resolve({ name: "resetPassword" })
 const siteUrl = `${location.protocol}//${location.host}${config.baseUrl}${resetPasswordRoute.fullPath}`
 
-const { username, isLoading, isFormValid, isSuccess, handleSubmit } = useForgotPasswordForm(props, emit, { siteUrl, siteName: config.title })
+const { username, isLoading, isFormValid, isSuccess, handleSubmit } = useForgotPasswordForm(props, emit, { siteUrl }) // the mail subject comes from the API's AccountEmails:SiteName
 const { translate: tm } = useLang()
 
 const feedback = useFeedback()
 watchEffect(() => {
     if (isSuccess.value) {
-        feedback.success(tm("passwordResetSent"))
+        feedback.success(tm("auth.passwordResetSent"))
     } else if (isSuccess.value === false) {
-        feedback.fail(tm("passwordResetFailed"))
+        feedback.fail(tm("auth.passwordResetFailed"))
     } else {
         feedback.reset()
     }
